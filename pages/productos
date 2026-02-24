@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos</title>
+</head>
+
+<body>
+    <!--Barra Navegación-->
+    <nav>
+        <a href="/index.html">
+            Home
+        </a>
+        <a href="">
+            nosotros
+        </a>
+    </nav>
+    <h1>Bienvenidos a la Veterinaria Patitas🐶​</h1>
+    <div>
+        <img src="/images/Vet3.jpeg" alt="#">
+    </div>
+    <hr>
+    <h2>Preparacion</h2>
+    <p>
+        En la Licenciatura en Medicina Veterinaria y Zootecnia aprenderás sobre la producción animal, a mantener la
+        salud pública veterinaria, administrar y vender productos relacionados con la ganadería, asegurar que los
+        alimentos sean seguros para el consumo humano o animal.
+
+    </p>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/xluNhJ09YFA?si=PTO1MOtEoUzZKuHT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</body>
+
+</html>
